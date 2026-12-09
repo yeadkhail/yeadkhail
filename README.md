@@ -50,11 +50,3 @@ I study Computer Science and build things in my free time: small services, tooli
 ## Quick tips for contacting / collaborating
 
 - Open to project ideas, small collaborations, or code reviews.  
-- Best way to reach me: open an issue on a repo or send an email (PGP public key linked below if you want encrypted mail).
-
----
-
-## PGP
-
-- Public key: https://gist.github.com/yeadkhail/5f3f47da4e1d20664eecfb4023201414  
-- Fingerprint: `3FB2 B484 A511 621D 6083 DE87 0959 9F59 F467 42DD`
