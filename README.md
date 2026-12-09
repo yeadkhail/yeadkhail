@@ -1,7 +1,7 @@
 
 # Hi — I’m Mohammad Yead Khail
 
-Computer-science undergrad who likes writing clean code, breaking (and fixing) things, and learning how systems really work — especially in software development and cybersecurity.
+Computer-science grad who likes writing code, breaking (and fixing) things, and learning how systems really work — especially in software development and cybersecurity.
 
 ---
 
