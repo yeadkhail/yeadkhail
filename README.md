@@ -29,13 +29,7 @@ I study Computer Science and build things in my free time: small services, tooli
 
 ---
 
-## Current focus
 
-- Deepening Rust & Python skills through small projects and tooling.  
-- CTF practice: binary pwn, reversing, and forensic challenges.  
-- Building web backends with Spring Boot.
-
----
 
 ## Projects (pinned)
 
